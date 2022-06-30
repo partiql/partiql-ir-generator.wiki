@@ -1,5 +1,3 @@
-# Appendix
-
 ## Type Universe Grammar
 
 TODO: Actually make this EBNF

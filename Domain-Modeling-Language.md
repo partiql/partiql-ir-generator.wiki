@@ -1,4 +1,4 @@
-# PIG Type Domain Modeling Language
+## Overview
 
 A simple DSL (domain specific language) based on the [Ion text format](https://amzn.github.io/ion-docs/docs/spec.html)
 is used to define a type universe. Within a type universe, the developer defines one or more type domains, each of which

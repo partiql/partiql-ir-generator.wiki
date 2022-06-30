@@ -1,5 +1,3 @@
-# PartiQL IR Generator — PIG
-
 ## Overview
 
 PIG is a compiler framework, domain modeling tool and code generator for tree data structures such as ASTs (Abstract

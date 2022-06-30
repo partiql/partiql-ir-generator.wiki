@@ -1,4 +1,4 @@
-# Traversing & Transforming Trees
+## Overview
 
 PIG generates four different types of tree traversals for performing various tasks. Each is described in the
 sub-headings of this section.

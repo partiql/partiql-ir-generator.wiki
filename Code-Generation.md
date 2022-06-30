@@ -1,5 +1,3 @@
-# Code Generation
-
 ## Overview
 
 TODO
