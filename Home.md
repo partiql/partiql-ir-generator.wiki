@@ -48,7 +48,7 @@ future):
 - Functions to convert each tree between instances of the generated classes and its s-expression representation.
 - Builder functions, for easily composing deeply nested instances of the strongly typed classes.
 
-Details can be found in [Code Generation](./Code-Generation.md).
+Details can be found in [Code Generation](./Code-Generation).
 
 ## License
 
